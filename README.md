@@ -23,14 +23,6 @@ project, its functionality, compatibility, and limitations.
 - Technical limitations
 - Security considerations
 
-## ⚠️ Important Information
-
-Third-party modifications may violate the game's
-Terms of Service and result in account restrictions.
-
-Always review software permissions and verify files
-before execution. Keep your security software enabled.
-
 ## 🐛 Issues & Feedback
 
 When reporting an issue, please include:
