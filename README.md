@@ -1,41 +1,48 @@
-# ROB RUN — Project Documentation
+# ROB RUN | HUSTLE
+
+> Third-party software documentation for ROB RUN.
 
 ---
 
-## 📖 About
+## 📖 Overview
 
-This repository contains documentation and technical
-information about the ROB RUN third-party software.
+This repository provides information about the HUSTLE
+project, its functionality, compatibility, and limitations.
 
-## 📷 Screenshots
+## 📂 Repository Contents
 
-Screenshots pending.
+| File | Description |
+|------|-------------|
+| README.md | Project documentation |
+| hustle+spoof.zip | Software archive |
 
-## 💻 System Requirements
+## 📋 Documentation
 
-| Component | Requirements |
-|-----------|--------------|
-| Operating System | Unverified |
-| Architecture | Unverified |
-| Dependencies | Undocumented |
+- Project overview
+- Compatibility information
+- Technical limitations
+- Security considerations
 
-## 🔐 Security & Privacy
+## ⚠️ Important Information
 
-- Source code availability: Not provided
-- System modifications: Undocumented
-- Data collection: Unverified
-- Security audit: Not provided
+Third-party modifications may violate the game's
+Terms of Service and result in account restrictions.
 
-## ⚠️ Disclaimer
+Always review software permissions and verify files
+before execution. Keep your security software enabled.
 
-Third-party software may result in account restrictions
-or permanent bans. Do not disable security protection
-or execute unverified files.
+## 🐛 Issues & Feedback
 
-## 📝 Changelog
+When reporting an issue, please include:
 
-No documented releases yet.
+- Windows version
+- Software version
+- Description of the problem
+- Relevant screenshots
 
-## 🐛 Bug Reports
+Never share passwords or personal information.
 
-Please use GitHub Issues to report technical problems.
+---
+
+**Independent project. Not affiliated with the
+official ROB RUN development team.**
