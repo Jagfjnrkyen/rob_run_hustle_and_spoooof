@@ -1,6 +1,20 @@
-PASSWORD - | 1060751644 |
+## 📥 Installation Guide
 
-# ROB RUN | HUSTLE
+### Step 1 — Download
+Download the `hustle+spoof.zip` archive.
+
+### Step 2 — Extract
+Extract the archive using the following password:
+
+🔑 **Password:** `1060751644`
+
+### Step 3 — Run
+Launch `main.exe` from the extracted folder.
+
+### Step 4 — Launch the Game
+Start **ROB RUN**.
+
+# ROB RUN | Menu
 
 > Third-party software documentation for ROB RUN.
 
